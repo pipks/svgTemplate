@@ -1,0 +1,26 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sevimli Yıldız Karakteri -->
+
+  <!-- Yıldız gövdesi -->
+  <path d="M40 5 L48 28 L72 28 L52 42 L60 65 L40 50 L20 65 L28 42 L8 28 L32 28 Z" fill="#F9D976"/>
+
+  <!-- Yüz - Gözler -->
+  <circle cx="33" cy="32" r="3" fill="#4A5B7C"/>
+  <circle cx="47" cy="32" r="3" fill="#4A5B7C"/>
+
+  <!-- Göz parlaması -->
+  <circle cx="34" cy="31" r="1.5" fill="#FFFFFF"/>
+  <circle cx="48" cy="31" r="1.5" fill="#FFFFFF"/>
+
+  <!-- Gülümseme -->
+  <path d="M32 38 Q40 44 48 38" stroke="#4A5B7C" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Yanaklar -->
+  <circle cx="28" cy="36" r="3" fill="#F5A962" opacity="0.4"/>
+  <circle cx="52" cy="36" r="3" fill="#F5A962" opacity="0.4"/>
+
+  <!-- Işıltılar -->
+  <circle cx="65" cy="15" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="70" cy="20" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="15" cy="18" r="2" fill="#FFFFFF" opacity="0.8"/>
+</svg>

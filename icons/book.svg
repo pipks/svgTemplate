@@ -1,0 +1,28 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Kitap İkonu (DERSLER) -->
+
+  <!-- Kitap sol sayfası -->
+  <path d="M20 15 L20 60 Q20 65 25 65 L37 65 L37 15 Q37 12 34 12 L23 12 Q20 12 20 15 Z" fill="#FFFFFF"/>
+
+  <!-- Kitap sağ sayfası -->
+  <path d="M60 15 L60 60 Q60 65 55 65 L43 65 L43 15 Q43 12 46 12 L57 12 Q60 12 60 15 Z" fill="#FFFFFF"/>
+
+  <!-- Orta ayırıcı -->
+  <rect x="38" y="12" width="4" height="53" fill="#E8E8E8"/>
+
+  <!-- Sol sayfa çizgileri -->
+  <line x1="24" y1="22" x2="33" y2="22" stroke="#D0D0D0" stroke-width="1.5"/>
+  <line x1="24" y1="28" x2="33" y2="28" stroke="#D0D0D0" stroke-width="1.5"/>
+  <line x1="24" y1="34" x2="33" y2="34" stroke="#D0D0D0" stroke-width="1.5"/>
+  <line x1="24" y1="40" x2="33" y2="40" stroke="#D0D0D0" stroke-width="1.5"/>
+
+  <!-- Sağ sayfa çizgileri -->
+  <line x1="47" y1="22" x2="56" y2="22" stroke="#D0D0D0" stroke-width="1.5"/>
+  <line x1="47" y1="28" x2="56" y2="28" stroke="#D0D0D0" stroke-width="1.5"/>
+  <line x1="47" y1="34" x2="56" y2="34" stroke="#D0D0D0" stroke-width="1.5"/>
+  <line x1="47" y1="40" x2="56" y2="40" stroke="#D0D0D0" stroke-width="1.5"/>
+
+  <!-- Kitap kenarları (gölge) -->
+  <path d="M20 60 L20 65 Q20 68 23 68 L37 68" stroke="#C0C0C0" stroke-width="2" fill="none"/>
+  <path d="M60 60 L60 65 Q60 68 57 68 L43 68" stroke="#C0C0C0" stroke-width="2" fill="none"/>
+</svg>

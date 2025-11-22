@@ -1,0 +1,28 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Matematik Uzayı Banner -->
+
+  <!-- Banner alt tabakası (gölge) -->
+  <rect x="42" y="32" width="316" height="48" rx="8" fill="#3A4A67" opacity="0.3"/>
+
+  <!-- Ana banner gövdesi -->
+  <rect x="40" y="30" width="320" height="45" rx="8" fill="#4A5B7C"/>
+
+  <!-- Banner üst highlight -->
+  <rect x="40" y="30" width="320" height="15" rx="8" fill="#5C7AA5" opacity="0.4"/>
+
+  <!-- Banner kenar çizgileri -->
+  <rect x="40" y="30" width="320" height="45" rx="8" fill="none" stroke="#364159" stroke-width="2"/>
+
+  <!-- Dekoratif köşe elementleri -->
+  <circle cx="48" cy="38" r="3" fill="#F5A962"/>
+  <circle cx="352" cy="38" r="3" fill="#F5A962"/>
+  <circle cx="48" cy="67" r="3" fill="#F5A962"/>
+  <circle cx="352" cy="67" r="3" fill="#F5A962"/>
+
+  <!-- Banner bantları -->
+  <path d="M40 45 L30 35 L25 40 L35 50 Z" fill="#F5A962"/>
+  <path d="M360 45 L370 35 L375 40 L365 50 Z" fill="#F5A962"/>
+
+  <!-- Metin için yer (YAZIYA GÖRE DÜZENLENEBİLİR) -->
+  <!-- Text elementleri HTML/CSS ile daha iyi render edilir -->
+</svg>

@@ -1,0 +1,28 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ayarlar Dişli İkonu (AYARLAR) -->
+
+  <!-- Dişli dışları -->
+  <rect x="36" y="8" width="8" height="12" rx="1" fill="#FFFFFF"/>
+  <rect x="60" y="18" width="12" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="64" y="36" width="12" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="60" y="54" width="12" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="36" y="60" width="8" height="12" rx="1" fill="#FFFFFF"/>
+  <rect x="8" y="54" width="12" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="4" y="36" width="12" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="8" y="18" width="12" height="8" rx="1" fill="#FFFFFF"/>
+
+  <!-- Ana dişli çemberi -->
+  <circle cx="40" cy="40" r="20" fill="#FFFFFF"/>
+
+  <!-- İç delik -->
+  <circle cx="40" cy="40" r="10" fill="none" stroke="#E0E0E0" stroke-width="2"/>
+
+  <!-- Orta delik -->
+  <circle cx="40" cy="40" r="6" fill="#D0D0D0"/>
+
+  <!-- Vida delikleri -->
+  <circle cx="40" cy="26" r="1.5" fill="#C0C0C0"/>
+  <circle cx="54" cy="40" r="1.5" fill="#C0C0C0"/>
+  <circle cx="40" cy="54" r="1.5" fill="#C0C0C0"/>
+  <circle cx="26" cy="40" r="1.5" fill="#C0C0C0"/>
+</svg>

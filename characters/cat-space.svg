@@ -1,0 +1,54 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Uzay Kaskli Mavi Kedi -->
+
+  <!-- Gövde -->
+  <circle cx="50" cy="60" r="25" fill="#7EC8E3"/>
+
+  <!-- Kafa -->
+  <circle cx="50" cy="35" r="20" fill="#7EC8E3"/>
+
+  <!-- Kulaklar -->
+  <path d="M35 22 L30 10 L40 18 Z" fill="#7EC8E3"/>
+  <path d="M65 22 L70 10 L60 18 Z" fill="#7EC8E3"/>
+
+  <!-- İç kulak -->
+  <path d="M37 20 L33 12 L41 18 Z" fill="#F5A962" opacity="0.6"/>
+  <path d="M63 20 L67 12 L59 18 Z" fill="#F5A962" opacity="0.6"/>
+
+  <!-- Uzay kaskı -->
+  <circle cx="50" cy="35" r="22" fill="#87CEEB" opacity="0.3" stroke="#5DADE2" stroke-width="2"/>
+
+  <!-- Kask yansıması -->
+  <ellipse cx="45" cy="30" rx="8" ry="10" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- Gözler -->
+  <circle cx="43" cy="35" r="3" fill="#4A5B7C"/>
+  <circle cx="57" cy="35" r="3" fill="#4A5B7C"/>
+
+  <!-- Göz parlaması -->
+  <circle cx="44" cy="34" r="1.5" fill="#FFFFFF"/>
+  <circle cx="58" cy="34" r="1.5" fill="#FFFFFF"/>
+
+  <!-- Burun -->
+  <circle cx="50" cy="40" r="2" fill="#F5A962"/>
+
+  <!-- Ağız -->
+  <path d="M50 40 L48 44" stroke="#4A5B7C" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M50 40 L52 44" stroke="#4A5B7C" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M48 44 Q50 46 52 44" stroke="#4A5B7C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Bacaklar -->
+  <ellipse cx="38" cy="82" rx="6" ry="10" fill="#7EC8E3"/>
+  <ellipse cx="62" cy="82" rx="6" ry="10" fill="#7EC8E3"/>
+
+  <!-- Ayaklar -->
+  <ellipse cx="38" cy="90" rx="7" ry="4" fill="#5DADE2"/>
+  <ellipse cx="62" cy="90" rx="7" ry="4" fill="#5DADE2"/>
+
+  <!-- Kuyruk -->
+  <path d="M70 55 Q85 50 88 60 Q90 70 82 72" stroke="#7EC8E3" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+  <!-- Kol -->
+  <ellipse cx="30" cy="65" rx="8" ry="14" fill="#7EC8E3"/>
+  <ellipse cx="70" cy="65" rx="8" ry="14" fill="#7EC8E3"/>
+</svg>

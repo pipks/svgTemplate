@@ -1,0 +1,51 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Yeşil Zar/Oyun Karakteri (OYUNLAR) -->
+
+  <!-- Sol zar -->
+  <rect x="20" y="35" width="30" height="30" rx="5" fill="#7EC85C"/>
+
+  <!-- Sol zar gölgesi -->
+  <rect x="20" y="35" width="30" height="30" rx="5" fill="#000000" opacity="0.1"/>
+
+  <!-- Sol zar noktaları (2) -->
+  <circle cx="28" cy="45" r="3" fill="#FFFFFF"/>
+  <circle cx="42" cy="55" r="3" fill="#FFFFFF"/>
+
+  <!-- Sağ zar -->
+  <rect x="50" y="45" width="30" height="30" rx="5" fill="#95D97C"/>
+
+  <!-- Sağ zar gölgesi -->
+  <rect x="50" y="45" width="30" height="30" rx="5" fill="#000000" opacity="0.1"/>
+
+  <!-- Sağ zar noktaları (4) -->
+  <circle cx="57" cy="52" r="3" fill="#FFFFFF"/>
+  <circle cx="73" cy="52" r="3" fill="#FFFFFF"/>
+  <circle cx="57" cy="68" r="3" fill="#FFFFFF"/>
+  <circle cx="73" cy="68" r="3" fill="#FFFFFF"/>
+
+  <!-- Sevimli yüz (sol zarda) -->
+  <circle cx="30" cy="48" r="2" fill="#4A5B7C"/>
+  <circle cx="40" cy="48" r="2" fill="#4A5B7C"/>
+
+  <!-- Gülümseme -->
+  <path d="M28 54 Q35 58 42 54" stroke="#4A5B7C" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Sevimli yüz (sağ zarda) -->
+  <circle cx="60" cy="58" r="2" fill="#4A5B7C"/>
+  <circle cx="70" cy="58" r="2" fill="#4A5B7C"/>
+
+  <!-- Gülümseme -->
+  <path d="M58 64 Q65 68 72 64" stroke="#4A5B7C" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Işıltı efektleri -->
+  <circle cx="18" cy="30" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="25" cy="25" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="82" cy="42" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="88" cy="48" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- Hareket çizgileri -->
+  <path d="M15 50 L10 50" stroke="#95D97C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M15 55 L8 55" stroke="#95D97C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M85 65 L90 65" stroke="#95D97C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M85 70 L92 70" stroke="#95D97C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+</svg>

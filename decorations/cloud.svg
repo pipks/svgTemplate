@@ -1,0 +1,14 @@
+<svg width="120" height="60" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bulut Dekorasyonu -->
+
+  <!-- Bulut gövdesi -->
+  <ellipse cx="35" cy="35" rx="20" ry="18" fill="#FFFFFF"/>
+  <ellipse cx="60" cy="30" rx="25" ry="22" fill="#FFFFFF"/>
+  <ellipse cx="85" cy="35" rx="22" ry="18" fill="#FFFFFF"/>
+
+  <!-- Alt tabanı düzleştirmek için dikdörtgen -->
+  <rect x="15" y="30" width="90" height="25" fill="#FFFFFF"/>
+
+  <!-- Bulut alt gölgesi -->
+  <ellipse cx="60" cy="52" rx="40" ry="5" fill="#E0E0E0" opacity="0.3"/>
+</svg>

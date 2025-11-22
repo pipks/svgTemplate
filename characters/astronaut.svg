@@ -1,0 +1,43 @@
+<svg width="100" height="120" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Astronot karakteri -->
+
+  <!-- Gövde -->
+  <ellipse cx="50" cy="75" rx="22" ry="28" fill="#E8E8E8"/>
+
+  <!-- Kollar -->
+  <ellipse cx="30" cy="70" rx="8" ry="18" fill="#E8E8E8"/>
+  <ellipse cx="70" cy="70" rx="8" ry="18" fill="#E8E8E8"/>
+
+  <!-- Eller -->
+  <circle cx="30" cy="88" r="7" fill="#F5A962"/>
+  <circle cx="70" cy="88" r="7" fill="#F5A962"/>
+
+  <!-- Bacaklar -->
+  <rect x="38" y="95" width="10" height="20" rx="5" fill="#E8E8E8"/>
+  <rect x="52" y="95" width="10" height="20" rx="5" fill="#E8E8E8"/>
+
+  <!-- Ayakkabılar -->
+  <ellipse cx="43" cy="113" rx="8" ry="5" fill="#4A5B7C"/>
+  <ellipse cx="57" cy="113" rx="8" ry="5" fill="#4A5B7C"/>
+
+  <!-- Kafa -->
+  <circle cx="50" cy="35" r="20" fill="#E8E8E8"/>
+
+  <!-- Kask/Visor -->
+  <ellipse cx="50" cy="35" rx="18" ry="16" fill="#4A5B7C" opacity="0.8"/>
+
+  <!-- Göz yansıması -->
+  <ellipse cx="45" cy="32" rx="4" ry="6" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- Göğüs paneli -->
+  <rect x="42" y="65" width="16" height="18" rx="2" fill="#5C7AA5"/>
+
+  <!-- Göğüs detayları -->
+  <rect x="45" y="68" width="3" height="3" rx="1" fill="#E74C3C"/>
+  <rect x="52" y="68" width="3" height="3" rx="1" fill="#3498DB"/>
+  <rect x="45" y="74" width="10" height="2" rx="1" fill="#95A5A6"/>
+
+  <!-- Anten -->
+  <line x1="50" y1="15" x2="50" y2="8" stroke="#F5A962" stroke-width="2"/>
+  <circle cx="50" cy="6" r="3" fill="#E74C3C"/>
+</svg>

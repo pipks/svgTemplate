@@ -1,0 +1,48 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Turuncu Baykuş (DERSLER) -->
+
+  <!-- Gövde -->
+  <ellipse cx="50" cy="60" rx="28" ry="32" fill="#E67E56"/>
+
+  <!-- Kafa -->
+  <circle cx="50" cy="35" r="25" fill="#E67E56"/>
+
+  <!-- Kulak tüyleri -->
+  <ellipse cx="32" cy="15" rx="6" ry="12" fill="#D96846"/>
+  <ellipse cx="68" cy="15" rx="6" ry="12" fill="#D96846"/>
+
+  <!-- Göz alanları (beyaz) -->
+  <circle cx="40" cy="35" r="12" fill="#FFFFFF"/>
+  <circle cx="60" cy="35" r="12" fill="#FFFFFF"/>
+
+  <!-- Göz bebekleri -->
+  <circle cx="40" cy="35" r="7" fill="#4A5B7C"/>
+  <circle cx="60" cy="35" r="7" fill="#4A5B7C"/>
+
+  <!-- Göz parlaması -->
+  <circle cx="42" cy="33" r="3" fill="#FFFFFF"/>
+  <circle cx="62" cy="33" r="3" fill="#FFFFFF"/>
+
+  <!-- Gaga -->
+  <path d="M50 40 L45 48 L55 48 Z" fill="#F5A962"/>
+
+  <!-- Kanatlar -->
+  <ellipse cx="25" cy="65" rx="10" ry="20" fill="#D96846"/>
+  <ellipse cx="75" cy="65" rx="10" ry="20" fill="#D96846"/>
+
+  <!-- Göğüs deseni -->
+  <path d="M40 55 Q50 58 60 55" stroke="#D96846" stroke-width="2" fill="none"/>
+  <path d="M40 62 Q50 65 60 62" stroke="#D96846" stroke-width="2" fill="none"/>
+  <path d="M40 69 Q50 72 60 69" stroke="#D96846" stroke-width="2" fill="none"/>
+
+  <!-- Bacaklar -->
+  <rect x="42" y="85" width="6" height="10" rx="2" fill="#F5A962"/>
+  <rect x="52" y="85" width="6" height="10" rx="2" fill="#F5A962"/>
+
+  <!-- Pençeler -->
+  <path d="M40 95 L38 98 M42 95 L42 98 M44 95 L44 98" stroke="#D96846" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50 95 L48 98 M52 95 L52 98 M54 95 L54 98" stroke="#D96846" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Kitap (baykuş tutuyor) -->
+  <rect x="35" y="70" width="30" height="3" rx="1" fill="#4A5B7C"/>
+</svg>
